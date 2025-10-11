@@ -49,7 +49,7 @@ Use the provided templates to make it easier for everyone!
 
 ## 🌍 Join the Community
 Want to chat, brainstorm, or just hang out?  
-Join our community space → [Discord Invite](https://discord.gg/skirtz)
+Join our community space → [Discord Invite](https://discord.gg/raveanclaw)
 
 ---
 
