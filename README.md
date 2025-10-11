@@ -46,4 +46,4 @@ Check out the [CONTRIBUTING.md](./CONTRIBUTING.md) for full contribution guideli
 ## 🧩 License
 
 This project is licensed under the [MIT License](./LICENSE).  
-© 2025 [Sk*rtz Community](https://github.com/skirtz)
+© 2025 [Sk*rtz Community](https://github.com/MSync-Tech)
